@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+checkpoints/*.pt
+results/*.json
+results/*.png
+data/*.csv
+!.gitkeep
